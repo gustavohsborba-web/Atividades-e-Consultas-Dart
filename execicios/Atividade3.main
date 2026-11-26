@@ -1,0 +1,34 @@
+class Aluno {
+  String nome;
+  String curso;
+  int idade;
+
+  Aluno(this.nome, this.curso, this.idade);
+
+  void apresentar() {
+    print("$nome está cursando $curso com $idade anos.");
+  }
+
+  // O método fica DENTRO da classe Aluno e usa o tipo "bool"
+  bool ehMaiorDeIdade() {
+    return idade >= 18;
+  }
+} // <-- Fecha a classe Aluno aqui
+
+void main() {
+  List<Aluno> lista = [
+    Aluno("Gustavo", "Desenvolvimento de Sistemas", 16),
+    Aluno("Matheus", "DS", 15),
+    Aluno("Maria", "Química", 17),
+  ];
+
+  // Percorre a lista para cada aluno
+  for (Aluno aluno in lista) {
+    aluno.apresentar();
+
+    // O "if" fica DENTRO do "for" e usa a variável "aluno"
+    if (aluno.ehMaiorDeIdade()) {
+      print("Você é de maior!");
+    }
+  }
+}
