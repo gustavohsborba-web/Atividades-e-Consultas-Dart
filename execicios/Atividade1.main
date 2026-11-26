@@ -1,0 +1,24 @@
+class Aluno {
+  String nome;
+  String curso;
+  int idade;
+
+  Aluno(this.nome, this.curso, this.idade);
+
+  void mostrar() {
+    print("$nome está cursando $curso com $idade anos.");
+  }
+} // <-- Fecha a classe Aluno aqui
+
+void main() {
+  List<Aluno> lista = [
+    Aluno("Gustavo", "Desenvolvimento de Sistemas", 16),
+    Aluno("Matheus", "DS", 15),
+    Aluno("Maria", "Química", 17),
+  ];
+
+  // Percorre a lista e chama o método mostrar() para cada aluno
+  for (Aluno aluno in lista) {
+    aluno.mostrar();
+  }
+}
